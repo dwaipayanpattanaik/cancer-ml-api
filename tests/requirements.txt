@@ -1,0 +1,19 @@
+# Core numerical/data processing
+numpy
+pandas
+
+# Machine learning (model training, evaluation)
+scikit-learn
+
+# Model serialization (save/load trained models)
+joblib
+
+# Excel support (read/write XLSX metadata files)
+openpyxl
+
+# Visualization (optional, for future notebooks)
+matplotlib
+seaborn
+
+# Dev/test
+pytest
